@@ -1,5 +1,6 @@
 package com.mariver.dashboard;
 
+import com.mariver.dashboard.dto.DashboardResponse;
 import com.mariver.user.User;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.core.Authentication;
